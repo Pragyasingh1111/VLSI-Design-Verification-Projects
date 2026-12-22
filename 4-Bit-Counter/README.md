@@ -20,3 +20,6 @@ Designed and simulated a 4-bit synchronous up counter using Verilog HDL. The cou
 
 ## Verification
 Developed a testbench to generate clock pulses, apply reset and observe counter values through simulation, including rollover behavior.
+
+## EDA Playground Simulation
+[Run 4-Bit Counter Simulation](https://www.edaplayground.com/x/Jq4Z)

@@ -21,3 +21,6 @@ Designed and simulated a 4-bit Arithmetic Logic Unit (ALU) using Verilog HDL. Th
 
 ## Verification
 Created a testbench to apply different input combinations and observe the corresponding ALU outputs through simulation.
+
+## EDA Playground Simulation
+[Run 4-Bit ALU Simulation](https://www.edaplayground.com/x/jB8S)
